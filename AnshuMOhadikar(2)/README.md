@@ -2,7 +2,7 @@
 # TutedudeAssignment2
 
 
-<h4> Task 2: Task: HTML Laundry Wallah / Laundry Mart </h4>
+Task 2: Task: HTML Laundry Wallah / Laundry Mart
 
 <p><b>Problem Statement:</b> Laundry Wallah / Laundry Mart HTML Webpage
 Laundry Wallah / Laundry Mart, a premier laundry service, is enhancing its online presence through a HTML webpage. <br>
